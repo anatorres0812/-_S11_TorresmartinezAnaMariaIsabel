@@ -14,4 +14,16 @@ public class Prestamo {
     public String getLibro() { return libro; }
     public String getUsuario() { return usuario; }
     public String getFecha() { return fecha; }
+
+    public void setLibro(String libro) {
+        this.libro = libro;
+    }
+
+    public void setUsuario(String usuario) {
+        this.usuario = usuario;
+    }
+
+    public void setFecha(String fecha) {
+        this.fecha = fecha;
+    }
 }

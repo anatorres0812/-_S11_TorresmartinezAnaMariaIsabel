@@ -1,6 +1,5 @@
 package vallegrande.edu.pe.view;
 
-
 import vallegrande.edu.pe.controller.PrestamoController;
 import vallegrande.edu.pe.model.Prestamo;
 
@@ -71,6 +70,9 @@ public class PrestamoCrudView extends JFrame {
         btnEliminar.setBackground(new Color(192, 57, 43));
         btnEliminar.setForeground(Color.WHITE);
 
+        btnVolver.setBackground(Color.GRAY);
+        btnVolver.setForeground(Color.WHITE);
+
         botones.add(btnAgregar);
         botones.add(btnEliminar);
         botones.add(btnVolver);
@@ -104,13 +106,14 @@ public class PrestamoCrudView extends JFrame {
                 JOptionPane.showMessageDialog(this, "Seleccione un registro");
             }
         });
+
+        cargarTabla(); // cargar tabla al inicio
     }
 
     private boolean validar(){
         if(txtLibro.getText().isEmpty() ||
                 txtUsuario.getText().isEmpty() ||
                 txtFecha.getText().isEmpty()){
-
             JOptionPane.showMessageDialog(this, "Complete todos los campos");
             return false;
         }
